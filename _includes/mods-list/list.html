@@ -2,7 +2,6 @@
 <article class="mod-listing">
     <header>
         <div class="element-anchor" id="{{ mod.slug }}">
-            <a href="#{{ mod.slug }}"></a>
             <div class="title">
                 <h2>
                 {%- if mod.title-image -%}
@@ -14,6 +13,7 @@
                 </h2>
                 {% include elements/mod-label.html mod=mod %}
             </div>
+            <a href="#{{ mod.slug }}"></a>
         </div>
         <div class="misc">
         {%- if mod.date and mod.first-release -%}

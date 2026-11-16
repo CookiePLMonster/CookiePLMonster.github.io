@@ -243,7 +243,7 @@ Icon filtering was also not set consistently, so depending on what other UI elem
 or bilinear filtered; at 640x480 it was practically impossible to spot, but with high resolutions, it becomes obvious.
 Once again, Vice City fixes this issue, so it was spotted at some point, just too late for III PC to get this fix.
 
-### <span>Echo, <span class="extra-echo">echo, <span class="extra-echo">echo...</span></span> I didn't hear the car start</span>
+### Echo, <span class="extra-echo">echo, <span class="extra-echo">echo...</span></span> I didn't hear the car start
 
 This PC-exclusive and highly specific bug involves two systems intertwining together in a perfectly broken way: users reported that **sometimes**
 the engine start SFX would not play when entering parked cars, but other times, it would.

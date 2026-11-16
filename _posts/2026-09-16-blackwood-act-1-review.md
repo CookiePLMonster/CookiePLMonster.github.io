@@ -80,7 +80,7 @@ were still a thing, but were steadily fading out. A spot still fresh in everyone
 and with people connecting online mainly via their PCs rather than smartphones. All those tiny things work in favour of the game's neo-noir narrative
 and let it get away with some lack of polish common in games from those 15-ish years ago, but "inexcusable" in modern AAAs.
 
-# <span>Is it really *that* good?</span>
+# Is it really *that* good?
 
 I view Blackwood through a lens of an ambitious game done by a smaller team on a low budget, that doesn't try to bite off more than it can chew and knows exactly what it can or can't do.
 The overall package has some rough edges, but everything is perfectly playable. In a way, it reminds me of RoboCop: Rogue City -- that game knew exactly where its strong and weak spots were,

@@ -170,7 +170,7 @@ SilentPatch includes identical fixes for all 3 demos, and therefore I'll be only
 Screenshots included in this chapter are all taken with SilentPatch installed, as otherwise I would have to take them in 4:3.
 However, this is the **only** modified visual aspect of those demos.
 
-## <span>{% include elements/time.html date="2004-05-01" preset=site.date.year_month %} Demo</span>
+## {% include elements/time.html date="2004-05-01" preset=site.date.year_month %} Demo
 
 * Compilation date: **{% include elements/time.html date="2004-05-27 10:38:44+0000" preset=site.date.weekday_date_time %}**
 * Download links: {{ may_2004_download_links }}
@@ -217,7 +217,7 @@ or it was just not finalized yet and used sections of the existing tracks as pla
 
 I also have **not** fixed the crashes exclusive to this demo, so it is barely playable even patched. IMO this demo is not worth the effort, except for its rarity.
 
-## <span>{% include elements/time.html date="2004-06-01" preset=site.date.year_month %} Demo</span>
+## {% include elements/time.html date="2004-06-01" preset=site.date.year_month %} Demo
 
 * Compilation date: **{% include elements/time.html date="2004-06-23 09:22:06+0000" preset=site.date.weekday_date_time %}**
 * Download links: {{ june_2004_download_links }}; the installer doesn't allow picking an installation directory by default, [see below](#acclaim-installers) for a fix
@@ -260,7 +260,7 @@ Based on my observations, I could identify the following differences between May
 Aside from the compatibility issues of the configurator app, this build also introduced a peculiar issue where the HUD flickers randomly. Since the July build was also affected,
 I will explain this bug in detail [below](#acclaim-silentpatch-fixes).
 
-## <span>{% include elements/time.html date="2004-07-01" preset=site.date.year_month %} Demo</span>
+## {% include elements/time.html date="2004-07-01" preset=site.date.year_month %} Demo
 
 * Compilation date: **{% include elements/time.html date="2004-07-02 17:00:06+0000" preset=site.date.weekday_date_time %}**
 * Download links: {{ july_2004_download_links }}; the installer doesn't allow picking an installation directory by default, [see below](#acclaim-installers) for a fix
@@ -396,7 +396,7 @@ a free custom race form of the earlier demos, THQ demos are linear:
 It's clear that this demo showcases the game better, as the player gets a taste of what the career mode looks like, and they can experiment with the game's tuning system
 on their own, instead of relying on auto-mod from the Acclaim demo.
 
-## <span>{% include elements/time.html date="2005-01-01" preset=site.date.year_month %} Demo</span>
+## {% include elements/time.html date="2005-01-01" preset=site.date.year_month %} Demo
 
 * Compilation date: **{% include elements/time.html date="2005-01-28 15:07:00+0000" preset=site.date.weekday_date_time %}**
 * Download links: {{ january_2005_download_links }}
@@ -415,7 +415,7 @@ its layout is distinctly different from the final game, more resembling a career
 
 {% include figures/image.html link="/assets/img/posts/juiced-research/screens/jan-2005-career.jpg" thumbnail="/assets/img/posts/juiced-research/screens/thumb/jan-2005-career.jpg" %}
 
-## <span>{% include elements/time.html date="2005-04-01" preset=site.date.year_month %} Demo (v2.0)</span>
+## {% include elements/time.html date="2005-04-01" preset=site.date.year_month %} Demo (v2.0)
 
 * Compilation date: **{% include elements/time.html date="2005-04-14 15:54:25+0000" preset=site.date.weekday_date_time %}** (4 days before the full game)
 * Download links: {{ april_2005_download_links }}
@@ -444,7 +444,7 @@ Based on my observations, I could identify the following content differences bet
   According to [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Juiced#Widescreen_resolution), the Widescreen option in the full version
   of the game is for 16:10, not 16:9. I'm not sure why they changed it, and why they didn't leave both 16:9 and 16:10 as options instead.
 
-## <span>{% include elements/time.html date="2005-05-01" preset=site.date.year_month %} Demo (v2.1)</span>
+## {% include elements/time.html date="2005-05-01" preset=site.date.year_month %} Demo (v2.1)
 
 * Compilation date: **{% include elements/time.html date="2005-05-18 09:13:12+0000" preset=site.date.weekday_date_time %}** (30 days after the full game, 51 days before patch v1.01)
 * Download links: {{ may_2005_download_links }}; patches the above v2.0 demo to v2.1

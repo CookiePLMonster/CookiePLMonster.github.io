@@ -69,20 +69,19 @@ header, .posts {
 $heading-elements: h1, h2, h3, h4, h5, h6, dt, ".element-anchor";
 
 :is(#{$heading-elements}) {
-    &[id]:not(.no_anchor):has(a:first-child) {
-        display: flex;
-        align-items: center;
-        a:first-child {
+    &[id]:not(.no_anchor):has(a:last-child) {
+        div {
+            display: inline-block;
+        }
+        a:last-child {
             @include fa-solid.icon(fa.$var-link);
             @extend %uncolored-text;
             width: 2em;
             font-size: 0.8rem;
-            text-align: center;
-            order: 100;
             visibility: hidden;
         }
 
-        &:hover a:first-child {
+        &:hover a:last-child {
             visibility: visible;
         }
     }
