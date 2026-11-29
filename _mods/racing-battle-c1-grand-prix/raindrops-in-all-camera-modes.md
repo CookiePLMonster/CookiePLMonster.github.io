@@ -8,6 +8,9 @@ schema:
         "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/master/PS2/Racing%20Battle%20C1%20Grand%20Prix/Raindrops%20In%20All%20Camera%20Modes/SLPM-65897_9C4C9611_raindrops.pnach"]
 ---
 
+{:.disclaimer.info}
+This patch is shipped with PCSX2 starting with v2.9.204.
+
 Makes on-screen rain droplets display in all camera modes.
 
 {% include figures/image.html link="/assets/img/mods/txr-rain/racing-battle-c1-grand-prix.webp" thumbnail="auto" %}

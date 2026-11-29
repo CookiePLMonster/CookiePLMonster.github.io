@@ -9,6 +9,9 @@ schema:
         "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/master/PS2/Kaido%20Racer/Raindrops%20In%20All%20Camera%20Modes/SLPM-65514_C37C1B76_raindrops.pnach"]
 ---
 
+{:.disclaimer.info}
+This patch is shipped with PCSX2 starting with v2.9.204.
+
 Makes on-screen rain droplets display in all camera modes.
 
 {% include figures/image.html link="/assets/img/mods/txr-rain/kaido-racer.webp" thumbnail="auto" %}
