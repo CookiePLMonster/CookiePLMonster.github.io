@@ -22,10 +22,7 @@
   "devDependencies": {
     "gulp": "^5.0.1",
     "gulp-concat": "^2.6.1",
-    "gulp-terser": "^2.1.0"
-  },
-  "dependencies": {
-    "gulp-cli": "^3.1.0",
+    "gulp-terser": "^2.1.0",
     "svgo": "^4.1.0"
   }
 }
