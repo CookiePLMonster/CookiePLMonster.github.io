@@ -95,8 +95,9 @@ There's more than one way to achieve it.
    and set `LAUNCH OPTIONS` to `WINEDLLOVERRIDES="dinput8=n,b" %command%`.
    {% include figures/image.html thumbnail="/assets/img/setup/steam-wine-dll-override.png" %}
 2. Use `winecfg` tool to make a permanent override for a specific Wine prefix. First, you need to locate Wine prefix you wish to modify.
-   In case of Proton, Steam creates Wine prefix for each game in `$HOME/.steam/steam/steamapps/compatdata/game_id_goes_here/pfx`. For example,
-   for Yakuza 3 Remastered it will be `$HOME/.steam/steam/steamapps/compatdata/1088710/pfx` -- you can get game's id from the URL in Steam Store.
+   In case of Proton, Steam creates Wine prefix for each game in `steamapps/compatdata/game_id_goes_here/pfx`, inside the Steam library the game is installed in. For example,
+   for Yakuza 3 Remastered in the default library it will be `$HOME/.steam/steam/steamapps/compatdata/1088710/pfx` -- you can get game's id from the URL in Steam Store.
+   Flatpak and Snap versions of Steam keep their default library elsewhere; [this converter](https://steamvaults.org/tools/proton-path-converter#path=C%3A%5C&app=1088710&steam=flatpak){:target="_blank"} shows the prefix folder for both.
    Then you need to run `winecfg` with the path from the previous step:
    ```
    WINEPREFIX="$HOME/.steam/steam/steamapps/compatdata/1088710/pfx" winecfg
