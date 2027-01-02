@@ -19,7 +19,7 @@ These steps apply to any game.
 1. Locate the game entry in your Steam Library.
 2. Right-click on the game entry, select <kbd><samp>Manage</samp></kbd> &rarr; <kbd><samp>Browse local files</samp></kbd>.
    {% include figures/image.html thumbnail="/assets/img/setup/steam.jpg" %}
-3. An Explorer window will open, revealing your game directory. You'll want to put your mod files here.
+3. An Explorer window will open with the game's directory. Put your mod files there.
 
 ## GOG Galaxy
 
@@ -84,28 +84,26 @@ _This section is applicable only to select downloads._
 3. Make the necessary changes as instructed by individual mod's configuration files, and save the file.
 
 # Proton/Wine {#proton-wine}
-_This section is applicable only when not installing mods on Windows._
+_This section is applicable only when installing mods on a Linux system._
 
-In order to enable patch loaders you might need to perform a DLL override in your Wine prefix.
-For example, when the patch comes with the `dinput8.dll` file, you need to tell Wine explicitly that it's to be used.
-There's more than one way to achieve it.
+**If you are using [Proton version ≥ 10.0-1](https://github.com/ValveSoftware/Proton/wiki/Changelog#:~:text=Added%20support%20for%20game%20mods%20that%20load%20via%20custom%20dinput8.dll.), the following steps are not needed.**
 
-1. `WINEDLLOVERRIDES` variable lets you temporarily specify DLL overrides. It can be used from a command line as well as in the Steam launcher.
-   In case of command line, simply prepend the usual start command with `WINEDLLOVERRIDES="dinput8=n,b" `. For Steam, head to game's properties
+In order to enable patch loaders, you might need to perform a DLL override in your Wine prefix.  
+For example, when the patch has a file named `dinput8.dll`, you need to tell Wine explicitly that it has to be used; otherwise, the default Wine built-in replacement will be loaded, ignoring the custom mod DLL (a list of built-in Wine DLLs can be consulted [here](https://github.com/wine-mirror/wine/tree/master/dlls); anything not on that list does not need a DLL override).  
+There is more than one way to achieve it.  
+
+1. The `WINEDLLOVERRIDES` environment variable lets you temporarily specify DLL overrides. It can be used from the command-line as well as in Steam's game launch options.
+   For the command-line, simply prepend the usual start command with `WINEDLLOVERRIDES="dinput8=n,b"`. For Steam, head to game's properties
    and set `LAUNCH OPTIONS` to `WINEDLLOVERRIDES="dinput8=n,b" %command%`.
    {% include figures/image.html thumbnail="/assets/img/setup/steam-wine-dll-override.png" %}
-2. Use `winecfg` tool to make a permanent override for a specific Wine prefix. First, you need to locate Wine prefix you wish to modify.
-   In case of Proton, Steam creates Wine prefix for each game in `$HOME/.steam/steam/steamapps/compatdata/game_id_goes_here/pfx`. For example,
-   for Yakuza 3 Remastered it will be `$HOME/.steam/steam/steamapps/compatdata/1088710/pfx` -- you can get game's id from the URL in Steam Store.
-   Then you need to run `winecfg` with the path from the previous step:
+2. The `winecfg` tool allows the user to make a permanent override for a specific Wine prefix. To do that, you need to locate Wine prefix you wish to modify.
+   Then, run:
    ```
-   WINEPREFIX="$HOME/.steam/steam/steamapps/compatdata/1088710/pfx" winecfg
+   WINEPREFIX="$HOME/path/to/your/prefix" winecfg
    ```
    Select <kbd><samp>Libraries</samp></kbd> tab and fill the combo box with the name of the library you wish to override and hit <kbd><samp>Add</samp></kbd>.
-   You can verify that it's been added to the list below with `(native, builtin)` suffix. Then close the window with <kbd><samp>OK</samp></kbd> button.
-   {% include figures/image.html thumbnail="/assets/img/setup/winecfg-dll-override.png" %}
+   You can verify that it has been added to the list below with `(native, builtin)` suffix. Then close the window with the <kbd><samp>OK</samp></kbd> button.
+   {% include figures/image.html thumbnail="/assets/img/setup/winecfg-dll-override.png" %}  
+   For Proton, including games downloaded via Steam, install [Protontricks](https://github.com/Matoking/protontricks), select the game you wish to modify, then click <kbd><samp>OK</samp></kbd> on `Select the default wineprefix` and select `Run winecfg`. Afterwards, repeat the steps explained above.
 
-
-Related Wine documentation:
-- [More on DLL overrides](https://gitlab.winehq.org/wine/wine/-/wikis/Wine-User's-Guide#dll-overrides){:target="_blank"}
-- [More on WINEDLLOVERRIDES method](https://gitlab.winehq.org/wine/wine/-/wikis/Wine-User's-Guide#winedlloverrides-dll-overrides){:target="_blank"}
+More documentation about Wine DLL overrides can be found at the [Wine User's Guide](https://gitlab.winehq.org/wine/wine/-/wikis/Wine-User's-Guide#dll-overrides).
